@@ -1,0 +1,196 @@
+[
+    {
+        "name": "Porsche 911 Carrera",
+        "model": "911",
+        "year": "2024",
+        "price": "8.760.000.000",
+        "color": "Đen",
+        "description":"Thể thao, mạnh mẽ và sang trọng",
+         "image":"porsche-store\\911.jpg"
+    },
+
+    {
+        "name": "Porsche 911 Carrera GTS",
+        "model": "911",
+        "year": "2024",
+        "price": "10.500.000.000",
+        "color": "Đỏ",
+        "description": "Thiết kế thể thao, hiệu suất cao và đầy cá tính",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche 911 Turbo S",
+        "model": "911",
+        "year": "2024",
+        "price": "16.500.000.000",
+        "color": "Trắng",
+        "description": "Siêu xe thể thao với khả năng tăng tốc ấn tượng",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche 911 GT3",
+        "model": "911",
+        "year": "2024",
+        "price": "14.000.000.000",
+        "color": "Xám",
+        "description": "Mẫu xe thể thao hiệu suất cao lấy cảm hứng từ đường đua",
+         "image":"porsche-store\\911.jpg"
+    },
+    
+    {
+        "name": "Porsche 718 Cayman",
+        "model": "718 Cayman",
+        "year": "2024",
+        "price": "4.500.000.000",
+        "color": "Vàng",
+        "description": "Xe thể thao hai cửa với thiết kế nhỏ gọn và linh hoạt",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche 718 Boxster",
+        "model": "718 Boxster",
+        "year": "2024",
+        "price": "4.800.000.000",
+        "color": "Đỏ",
+        "description": "Xe mui trần thể thao mang phong cách trẻ trung và năng động",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche 718 Cayman GTS 4.0",
+        "model": "718 Cayman",
+        "year": "2024",
+        "price": "6.500.000.000",
+        "color": "Xám",
+        "description": "Động cơ mạnh mẽ, khả năng vận hành thể thao và chính xác",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche 718 Spyder RS",
+        "model": "718 Spyder",
+        "year": "2024",
+        "price": "9.000.000.000",
+        "color": "Trắng",
+        "description": "Xe mui trần hiệu suất cao với thiết kế đậm chất đường đua",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Taycan",
+        "model": "Taycan",
+        "year": "2024",
+        "price": "4.620.000.000",
+        "color": "Đen",
+        "description": "Xe điện thể thao kết hợp công nghệ hiện đại và sự sang trọng",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Taycan 4S",
+        "model": "Taycan",
+        "year": "2024",
+        "price": "5.500.000.000",
+        "color": "Xanh dương",
+        "description": "Xe điện thể thao dẫn động bốn bánh với khả năng vận hành mạnh mẽ",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Taycan Turbo",
+        "model": "Taycan",
+        "year": "2024",
+        "price": "8.000.000.000",
+        "color": "Bạc",
+        "description": "Xe điện cao cấp với công suất lớn và công nghệ tiên tiến",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Taycan Turbo S",
+        "model": "Taycan",
+        "year": "2024",
+        "price": "9.500.000.000",
+        "color": "Đỏ",
+        "description": "Phiên bản xe điện hiệu suất cao với khả năng tăng tốc vượt trội",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Panamera",
+        "model": "Panamera",
+        "year": "2024",
+        "price": "6.420.000.000",
+        "color": "Đen",
+        "description": "Sedan hạng sang kết hợp sự thoải mái và khả năng vận hành thể thao",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Panamera 4",
+        "model": "Panamera",
+        "year": "2024",
+        "price": "7.000.000.000",
+        "color": "Trắng",
+        "description": "Sedan thể thao dẫn động bốn bánh với nội thất tiện nghi",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Panamera GTS",
+        "model": "Panamera",
+        "year": "2024",
+        "price": "10.000.000.000",
+        "color": "Xám",
+        "description": "Sedan thể thao mạnh mẽ với thiết kế sang trọng và cá tính",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Panamera Turbo E-Hybrid",
+        "model": "Panamera",
+        "year": "2024",
+        "price": "12.000.000.000",
+        "color": "Xanh lá",
+        "description": "Sedan hạng sang sử dụng công nghệ hybrid hiệu suất cao",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Macan",
+        "model": "Macan",
+        "year": "2024",
+        "price": "3.350.000.000",
+        "color": "Bạc",
+        "description": "SUV thể thao nhỏ gọn với thiết kế hiện đại và linh hoạt",
+         "image":"porsche-store\\911.jpg"
+    },
+    
+    {
+        "name": "Porsche Macan Turbo Electric",
+        "model": "Macan Electric",
+        "year": "2024",
+        "price": "5.500.000.000",
+        "color": "Đen",
+        "description": "SUV điện hiệu suất cao với công nghệ tiên tiến",
+         "image":"porsche-store\\911.jpg"
+    },
+    
+    {
+        "name": "Porsche Cayenne S",
+        "model": "Cayenne",
+        "year": "2024",
+        "price": "7.500.000.000",
+        "color": "Đỏ",
+        "description": "SUV thể thao với động cơ mạnh mẽ và thiết kế đẳng cấp",
+         "image":"porsche-store\\911.jpg"
+    },
+    {
+        "name": "Porsche Cayenne GTS",
+        "model": "Cayenne",
+        "year": "2024",
+        "price": "8.500.000.000",
+        "color": "Xám",
+        "description": "SUV hiệu suất cao mang phong cách thể thao đặc trưng",
+         "image":"porsche-store\\911.jpg"
+    },
+    
+    {
+        "name": "Porsche Cayenne Coupe",
+        "model": "Cayenne Coupe",
+        "year": "2024",
+        "price": "6.000.000.000",
+        "color": "Xanh dương",
+        "description": "SUV coupe với đường nét thiết kế thể thao và sang trọng",
+         "image":"porsche-store\\911.jpg"
+    }
+]
